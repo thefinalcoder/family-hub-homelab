@@ -50,5 +50,5 @@ http.createServer(async(req,res)=>{
   res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'})
   res.end(req.method==='HEAD'?undefined:data)
  }catch{return fail(404,'Not found.')}
-}).listen(4173,'127.0.0.1',()=>console.log('Family Hub synthetic preview: http://127.0.0.1:4173'))
+}).listen(4173,'127.0.0.1',()=>console.log('Mishriki Cloud synthetic preview: http://127.0.0.1:4173'))
 

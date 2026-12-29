@@ -9,7 +9,7 @@ const extras:Record<string,string>={
 }
 export function Navigation({pages,tab,admin,choose}:any){
  const selected=tabs.includes(tab)?tab:'Apps'
- return <aside><strong><img width="42" src="/mark.svg" alt=""/>Family Hub</strong>
+ return <aside><strong><img width="42" src="/mark.svg" alt=""/>Mishriki Cloud</strong>
  <nav className="desktopNav" aria-label="Main">
  {Object.keys(pages).filter(k=>admin||k!=='Admin').map(k=>{
  const Icon=pages[k]

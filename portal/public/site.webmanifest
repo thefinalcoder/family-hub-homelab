@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Family Hub",
-  "short_name": "Family Hub",
+  "name": "Mishriki Cloud",
+  "short_name": "Mishriki Cloud",
   "display": "standalone",
   "start_url": "/",
   "scope": "/",

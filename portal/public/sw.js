@@ -1,7 +1,7 @@
 self.addEventListener('push',event=>{
  const data=event.data?.json()||{}
  event.waitUntil(Promise.all([
- self.registration.showNotification('Family Hub Home',{body:'You have a family update.',icon:'/mark.svg',data:{tab:data.tab}}),
+ self.registration.showNotification('Mishriki Cloud Home',{body:'You have a family update.',icon:'/mark.svg',data:{tab:data.tab}}),
  self.navigator.setAppBadge?.(1)
  ]))
 })

@@ -28,7 +28,7 @@ export default function Inbox({get,choose}:any){
  {open&&<div className="shade"><section role="dialog" aria-label="Notifications"><header><h2>Inbox</h2><button onClick={()=>show(false)} aria-label="Close"><X/></button></header>
  {data?.alerts.map((a:any)=><button className="row" key={a.at+a.label} onClick={()=>{show(false);choose(a.tab)}}>{!a.seen&&'• '}{a.label}</button>)}
  {data?.alerts.length?<button onClick={async()=>{await get('notifications',{action:'read'});await (navigator as any).clearAppBadge?.();refresh()}}>Mark all read</button>:<p>You’re all caught up.</p>}
- {data?.available&&<><h3>Alerts on this device</h3><p>On iPhone use Share → Add to Home Screen, then open Family Hub from its icon.</p>
+ {data?.available&&<><h3>Alerts on this device</h3><p>On iPhone use Share → Add to Home Screen, then open Mishriki Cloud from its icon.</p>
  {['brief','reminder',...(data.ring?['ring','overnight']:[])].map((k,i)=><label key={k}><input style={{width:'auto'}} type="checkbox" checked={!!prefs[k]} onChange={e=>edit({...prefs,[k]:e.target.checked})}/> {['Morning briefing','Reminders','Front door rings','Allow rings during quiet hours'][i]}</label>)}
  <p>Quiet hours · Pacific</p>{['start','end'].map(k=><label key={k}>{k}<input type="time" value={prefs[k]} onChange={e=>edit({...prefs,[k]:e.target.value})}/></label>)}
  <button className="primary" onClick={()=>toggle(true)}>Enable & save</button><button onClick={()=>toggle(false)}>Turn off</button><button onClick={test}>Send test notification</button></>}

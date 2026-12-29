@@ -30,7 +30,7 @@ export async function saveEvent({id,version,title,day,start,end,location='',deta
  }else{
   const uid=randomUUID()
   path=uid+'.ics';condition={'If-None-Match':'*'}
-  c=new ICAL.Component('vcalendar');c.updatePropertyWithValue('version','2.0');c.updatePropertyWithValue('prodid','-//Family Hub//Family//EN')
+  c=new ICAL.Component('vcalendar');c.updatePropertyWithValue('version','2.0');c.updatePropertyWithValue('prodid','-//Mishriki Cloud//Family//EN')
   v=new ICAL.Component('vevent');c.addSubcomponent(v);v.updatePropertyWithValue('uid',uid)
  }
  if((start||end)&&(!start||!end||end<=start))throw Error('invalid time')

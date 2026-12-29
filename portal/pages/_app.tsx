@@ -23,11 +23,11 @@ export default function App({Component,pageProps}:any){
  },[])
  return <>
   <Head>
-   <title>Family Hub · Family home</title>
+   <title>Mishriki Cloud · Family home</title>
    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
    <meta name="mobile-web-app-capable" content="yes"/>
    <meta name="apple-mobile-web-app-capable" content="yes"/>
-   <meta name="apple-mobile-web-app-title" content="Family Hub"/>
+   <meta name="apple-mobile-web-app-title" content="Mishriki Cloud"/>
    <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
    <meta name="theme-color" content="#f7f6ef" key="theme"/>
    <link rel="icon" href="/mark.svg"/>

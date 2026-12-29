@@ -1,8 +1,8 @@
-# Family Hub
+# Mishriki Cloud
 
 **A privacy-first, self-hosted family cloud and AI-enabled home portal.**
 
-I built Family Hub to give my family a single, secure place to manage everyday life: photos, files, documents, shared calendars, groceries, reminders, household information, media, and smart-home access. Instead of sending family information to a collection of unrelated cloud services, I designed and operated a private homelab with a mobile-friendly application, centralized identity, and local AI inference.
+I built Mishriki Cloud to give my family a single, secure place to manage everyday life: photos, files, documents, shared calendars, groceries, reminders, household information, media, and smart-home access. Instead of sending family information to a collection of unrelated cloud services, I designed and operated a private homelab with a mobile-friendly application, centralized identity, and local AI inference.
 
 This repository is a **sanitized engineering showcase**, not a production deployment or a copy of the family's data. It contains the application source, selected integration source, synthetic demonstration fixtures, and architectural documentation. All production domains, account identities, credentials, device identifiers, backups, data volumes, and live routing configuration are excluded.
 

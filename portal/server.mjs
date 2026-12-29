@@ -36,9 +36,9 @@ app.use((q,r,next)=>{r.set('Cache-Control','no-store');if(!["GET","HEAD"].includ
 app.get('/health',(q,r)=>r.send('ok'))
 app.get('/signed-out',(q,r)=>r.send(`<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Family sign-in · Family Hub</title>
+<title>Family sign-in · Mishriki Cloud</title>
 <style>body{margin:0;display:grid;place-items:center;min-height:100svh;background:#f7f6ef;color:#193b32;font:16px/1.5 system-ui}main{max-width:23rem;padding:2rem}h1{font:2.2rem Georgia}a{display:block;padding:14px;color:inherit;text-align:center}a:first-of-type{background:#193b32;color:white;border-radius:14px;text-decoration:none;font-weight:600}</style>
-<main><strong>FAMILY HUB FAMILY</strong><h1>Family sign-in</h1>
+<main><strong>MISHRIKI CLOUD</strong><h1>Family sign-in</h1>
 <a href="/auth/login">Sign in with Family</a>
 ${family?'<p>Cloudflare still recognizes this device. On a shared device, sign out of Cloudflare too.</p><a href="/cdn-cgi/access/logout">Sign out of Cloudflare</a>':''}</main></html>`))
 app.get('/auth/login',(q,r)=>{

@@ -25,7 +25,7 @@ async function photoApi(path,body){
 async function photos(){
  const {id}=await cfg('album')
  const album=await (await photoApi('albums/'+id)).json()
- if(album.id!==id||album.albumName!==(process.env.SHARED_ALBUM_NAME||'Family Hub Memories'))throw Error('album')
+ if(album.id!==id||album.albumName!==(process.env.SHARED_ALBUM_NAME||'Mishriki Cloud Memories'))throw Error('album')
  if(album.assetCount===0)return []
  const out=[]
  for(let page=1;page<=50;page++){

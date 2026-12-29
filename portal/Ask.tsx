@@ -13,8 +13,8 @@ export default function Ask({get,refresh,choose}:any){
  }catch{set(old=>[...old,{text:'Request expired or interrupted. Check the latest items before retrying.'}])}
  finally{if(id)refresh();wait(false)}
  }
- return visible?<section className="ask" aria-label="Ask Family Hub" onKeyDown={e=>{if(e.key==='Escape')show(false)}}>
- <header><Sparkles/><h2>Ask Family Hub</h2><button onClick={()=>show(false)} aria-label="Close assistant"><X/></button></header>
+ return visible?<section className="ask" aria-label="Ask Mishriki Cloud" onKeyDown={e=>{if(e.key==='Escape')show(false)}}>
+ <header><Sparkles/><h2>Ask Mishriki Cloud</h2><button onClick={()=>show(false)} aria-label="Close assistant"><X/></button></header>
  <small>Local AI · Shared changes need your confirmation</small>
  <div className="talk" aria-live="polite">
  {!log.length&&<><h3>How can I help?</h3>{['Where are my photos?','What’s on the shopping list?','Add milk and eggs to the shopping list','Post a note: Dinner at seven'].map(m=><button key={m} onClick={()=>ask(m)}>{m}</button>)}</>}
@@ -23,5 +23,5 @@ export default function Ask({get,refresh,choose}:any){
  {v.tab&&!v.id&&<button onClick={()=>{choose(v.tab);show(false)}}>Open {v.tab} ↗</button>}</div>)}
  {busy&&<small>Working on your Mac…</small>}<div ref={bottom}/></div>
  <form onSubmit={e=>{e.preventDefault();const f=e.currentTarget;ask(String(new FormData(f).get('message')));f.reset()}}><input autoFocus name="message" maxLength={600} placeholder="Ask about your home…" aria-label="Ask a question" required/><button disabled={busy} aria-label="Send"><ArrowUp/></button></form>
- </section>:<button className="askBtn" aria-label="Ask Family Hub" onClick={()=>show(true)}><Sparkles size={20}/><span>Ask Family Hub</span></button>
+ </section>:<button className="askBtn" aria-label="Ask Mishriki Cloud" onClick={()=>show(true)}><Sparkles size={20}/><span>Ask Mishriki Cloud</span></button>
 }
