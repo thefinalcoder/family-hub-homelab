@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#785353"/><stop offset=".52" stop-color="#d8855c"/><stop offset="1" stop-color="#f4bb76"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffd081" stop-opacity=".95"/><stop offset="1" stop-color="#e59d54" stop-opacity="0"/></radialGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#633d33"/><stop offset="1" stop-color="#301f21"/></linearGradient>
+ <pattern id="rail" width="34" height="140" patternUnits="userSpaceOnUse"><rect width="7" height="140" fill="#3f2926"/></pattern>
+ <g id="tree"><path fill="currentColor" d="M0 0l-24 70 11-5-25 55 18-6-30 60 24-6-34 54h120l-34-54 24 6-30-60 18 6-25-55 11 5Z"/></g>
+ <g id="lamp"><path stroke="#321e1b" stroke-width="4" d="M0 0V120"/><circle cy="156" r="127" fill="url(#glow)"/><path fill="#38241e" d="M-35 141L0 111l35 30v5h-70Z"/><path fill="#ffda92" stroke="#38241e" stroke-width="5" d="M-24 146h48l-6 54h-36Z"/><path stroke="#38241e" stroke-width="3" d="M0 145v56"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v650H0z"/>
+<circle cx="818" cy="226" r="181" fill="url(#glow)"/><circle cx="818" cy="226" r="51" fill="#ffe0a0"/>
+<path fill="#ac5d46" d="M0 274Q205 166 380 270T720 318Q820 303 934 239T1200 213V590H0Z"/>
+<path fill="#77423b" d="M0 250Q232 302 350 362T740 360T1200 280V570H0Z"/>
+<path fill="#513134" d="M0 393Q195 305 390 420T795 416T1200 335V570H0Z"/>
+<g color="#432c2e"><use href="#tree" transform="translate(297 193) scale(1.3)"/><use href="#tree" x="368" y="290"/><use href="#tree" x="897" y="292"/><use href="#tree" transform="translate(977 199) scale(1.4)"/></g>
+<path fill="url(#rail)" d="M0 428h1200v110H0z"/><path fill="#372426" d="M0 414h1200v18H0zM0 521h1200v30H0z"/>
+<path fill="url(#wood)" d="M0 0h1200v1060H0V0m196 93v439h808V93Z" fill-rule="evenodd"/>
+<path fill="#291d20" d="M0 0h1200v32L995 112H204L0 32M170 83h46v464h-46zm814 0h46v464h-46Z"/>
+<path stroke="#9d6244" stroke-width="3" d="M217 115v405m766-405v405M224 540h752M175 567h850M110 604h980"/>
+<use href="#lamp" x="272"/><use href="#lamp" x="928"/>
+<g fill="#2c2022"><path d="M78 492q-52-32-58-126 48 45 60 82-32-116 17-165 30 76 3 164 24-66 63-77-5 78-55 122Z"/><path d="M34 479h120l-14 110H48zM1053 486h117l-15 99h-88Z"/><circle cx="1112" cy="436" r="69"/></g>
+</svg>

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+config/
+state/
+backups/
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.log
+__pycache__/
+.DS_Store

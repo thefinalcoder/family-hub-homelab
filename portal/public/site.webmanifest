@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Family Hub",
+  "short_name": "Family Hub",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#f7f6ef",
+  "theme_color": "#f7f6ef",
+  "icons": [
+    {
+      "src": "/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

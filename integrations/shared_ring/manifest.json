@@ -1,0 +1,11 @@
+{
+ "domain": "shared_ring",
+ "name": "Example Home Ring",
+ "version": "1.0.0",
+ "config_flow": true,
+ "after_dependencies": ["ring"],
+ "documentation": "https://www.home-assistant.io/integrations/ring/",
+ "codeowners": [],
+ "iot_class": "cloud_polling",
+ "integration_type": "hub"
+}
